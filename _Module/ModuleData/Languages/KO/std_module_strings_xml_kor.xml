@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+	<tags>
+		<tag language="한국어" />
+	</tags>
+	<strings>
+		<string id="NMSPR_kr9HKW2" text="더 이상 박힌 투사체 없음 Redux" />
+		<string id="NMSPR_rTAJfN7" text="일반" />
+		<string id="NMSPR_xcxM2hk" text="주인공에게만 적용" />
+		<string id="NMSPR_7qqI0ne" text="활성화하면 플레이어 캐릭터(및 방패)에만 적용됩니다. 비활성화하면 임무의 모든 유닛에 제한이 적용됩니다. [기본값: 비활성화]" />
+		<string id="NMSPR_4yOY56o" text="방패에 적용" />
+		<string id="NMSPR_HDQFzqs" text="방패에 박히는 투사체에도 제한을 적용합니다. [기본값: 활성화]" />
+		<string id="NMSPR_saaDukV" text="치명타는 항상 박힘" />
+		<string id="NMSPR_sugoFU1" text="유닛을 죽인 투사체는 제한과 관계없이 항상 박힌 채로 남습니다. [기본값: 활성화]" />
+		<string id="NMSPR_yq6iVCZ" text="캐릭터 제한" />
+		<string id="NMSPR_qpTO6Gg" text="화살 제한" />
+		<string id="NMSPR_QEeYHMT" text="캐릭터에 박힐 수 있는 화살의 최대 개수. [기본값: 20]" />
+		<string id="NMSPR_8cC6uYn" text="볼트 제한" />
+		<string id="NMSPR_YKKUiXJ" text="캐릭터에 박힐 수 있는 볼트의 최대 개수. [기본값: 20]" />
+		<string id="NMSPR_pZsYpC2" text="투척 도끼 제한" />
+		<string id="NMSPR_MH88aiu" text="캐릭터에 박힐 수 있는 투척 도끼의 최대 개수. [기본값: 0]" />
+		<string id="NMSPR_cxixaO8" text="투척 단검 제한" />
+		<string id="NMSPR_QoEiO3j" text="캐릭터에 박힐 수 있는 투척 단검의 최대 개수. [기본값: 20]" />
+		<string id="NMSPR_4MYi200" text="투창 제한" />
+		<string id="NMSPR_TYMoHnC" text="캐릭터에 박힐 수 있는 투창의 최대 개수. [기본값: 0]" />
+		<string id="NMSPR_zz06NDH" text="방패 제한" />
+		<string id="NMSPR_DoBTXoR" text="방패 화살 제한" />
+		<string id="NMSPR_JjTT5lI" text="방패에 박힐 수 있는 화살의 최대 개수. [기본값: 20]" />
+		<string id="NMSPR_wxARRnl" text="방패 볼트 제한" />
+		<string id="NMSPR_YIq5hgC" text="방패에 박힐 수 있는 볼트의 최대 개수. [기본값: 20]" />
+		<string id="NMSPR_2z7Jqvh" text="방패 투척 도끼 제한" />
+		<string id="NMSPR_IWPvJli" text="방패에 박힐 수 있는 투척 도끼의 최대 개수. [기본값: 20]" />
+		<string id="NMSPR_fMBc3oV" text="방패 투척 단검 제한" />
+		<string id="NMSPR_ssa2g0T" text="방패에 박힐 수 있는 투척 단검의 최대 개수. [기본값: 20]" />
+		<string id="NMSPR_6aV2c4F" text="방패 투창 제한" />
+		<string id="NMSPR_Yu2sfGw" text="방패에 박힐 수 있는 투창의 최대 개수. [기본값: 0]" />
+		<string id="NMSPR_aC1wL4D" text="기술 설정" />
+		<string id="NMSPR_xEM5QLs" text="디버깅을 위한 로깅" />
+		<string id="NMSPR_E4vX840" text="디버깅을 위한 로깅(영어 전용). [기본값: 비활성화]" />
+	</strings>
+</base>

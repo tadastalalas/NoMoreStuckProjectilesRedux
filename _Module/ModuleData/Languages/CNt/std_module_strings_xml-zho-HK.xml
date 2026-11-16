@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+	<tags>
+		<tag language="繁體中文" />
+	</tags>
+	<strings>
+		<string id="NMSPR_kr9HKW2" text="不再有卡住的投射物 Redux" />
+		<string id="NMSPR_rTAJfN7" text="一般" />
+		<string id="NMSPR_xcxM2hk" text="僅影響主角" />
+		<string id="NMSPR_7qqI0ne" text="啟用後，僅影響玩家角色（及其盾牌）。停用後，限制適用於任務中的所有單位。[ 預設：停用 ]" />
+		<string id="NMSPR_4yOY56o" text="影響盾牌" />
+		<string id="NMSPR_HDQFzqs" text="同時對插在盾牌上的投射物套用限制。[ 預設：啟用 ]" />
+		<string id="NMSPR_saaDukV" text="致命一擊總是插附" />
+		<string id="NMSPR_sugoFU1" text="殺死單位的投射物總會插在其身上，不受限制影響。[ 預設：啟用 ]" />
+		<string id="NMSPR_yq6iVCZ" text="角色限制" />
+		<string id="NMSPR_qpTO6Gg" text="箭矢上限" />
+		<string id="NMSPR_QEeYHMT" text="角色身上最多可插附的箭矢數量。[ 預設：20 ]" />
+		<string id="NMSPR_8cC6uYn" text="弩矢上限" />
+		<string id="NMSPR_YKKUiXJ" text="角色身上最多可插附的弩矢數量。[ 預設：20 ]" />
+		<string id="NMSPR_pZsYpC2" text="飛斧上限" />
+		<string id="NMSPR_MH88aiu" text="角色身上最多可插附的飛斧數量。[ 預設：0 ]" />
+		<string id="NMSPR_cxixaO8" text="飛刀上限" />
+		<string id="NMSPR_QoEiO3j" text="角色身上最多可插附的飛刀數量。[ 預設：20 ]" />
+		<string id="NMSPR_4MYi200" text="標槍上限" />
+		<string id="NMSPR_TYMoHnC" text="角色身上最多可插附的標槍數量。[ 預設：0 ]" />
+		<string id="NMSPR_zz06NDH" text="盾牌限制" />
+		<string id="NMSPR_DoBTXoR" text="盾牌箭矢上限" />
+		<string id="NMSPR_JjTT5lI" text="盾牌上最多可插附的箭矢數量。[ 預設：20 ]" />
+		<string id="NMSPR_wxARRnl" text="盾牌弩矢上限" />
+		<string id="NMSPR_YIq5hgC" text="盾牌上最多可插附的弩矢數量。[ 預設：20 ]" />
+		<string id="NMSPR_2z7Jqvh" text="盾牌飛斧上限" />
+		<string id="NMSPR_IWPvJli" text="盾牌上最多可插附的飛斧數量。[ 預設：20 ]" />
+		<string id="NMSPR_fMBc3oV" text="盾牌飛刀上限" />
+		<string id="NMSPR_ssa2g0T" text="盾牌上最多可插附的飛刀數量。[ 預設：20 ]" />
+		<string id="NMSPR_6aV2c4F" text="盾牌標槍上限" />
+		<string id="NMSPR_Yu2sfGw" text="盾牌上最多可插附的標槍數量。[ 預設：0 ]" />
+		<string id="NMSPR_aC1wL4D" text="技術設定" />
+		<string id="NMSPR_xEM5QLs" text="除錯日誌" />
+		<string id="NMSPR_E4vX840" text="除錯日誌（僅限英文）。[ 預設：停用 ]" />
+	</strings>
+</base>

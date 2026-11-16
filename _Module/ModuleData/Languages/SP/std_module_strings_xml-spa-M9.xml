@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+	<tags>
+		<tag language="Español (LA)" />
+	</tags>
+	<strings>
+		<string id="NMSPR_kr9HKW2" text="No más proyectiles clavados Redux" />
+		<string id="NMSPR_rTAJfN7" text="General" />
+		<string id="NMSPR_xcxM2hk" text="Afectar solo al héroe principal" />
+		<string id="NMSPR_7qqI0ne" text="Si está activado, solo se ve afectado el personaje del jugador (y su escudo). Si está desactivado, los límites se aplican a todos los agentes de la misión. [Predeterminado: desactivado]" />
+		<string id="NMSPR_4yOY56o" text="Afectar escudos" />
+		<string id="NMSPR_HDQFzqs" text="También aplica los límites a los proyectiles que se clavan en los escudos. [Predeterminado: activado]" />
+		<string id="NMSPR_saaDukV" text="Los golpes mortales siempre se clavan" />
+		<string id="NMSPR_sugoFU1" text="Un proyectil que mata a un agente siempre queda clavado, sin importar los límites. [Predeterminado: activado]" />
+		<string id="NMSPR_yq6iVCZ" text="Límites del personaje" />
+		<string id="NMSPR_qpTO6Gg" text="Límite de flechas" />
+		<string id="NMSPR_QEeYHMT" text="Número máximo de flechas que pueden quedar clavadas en un personaje. [Predeterminado: 20]" />
+		<string id="NMSPR_8cC6uYn" text="Límite de virotes" />
+		<string id="NMSPR_YKKUiXJ" text="Número máximo de virotes que pueden quedar clavados en un personaje. [Predeterminado: 20]" />
+		<string id="NMSPR_pZsYpC2" text="Límite de hachas arrojadizas" />
+		<string id="NMSPR_MH88aiu" text="Número máximo de hachas arrojadizas que pueden quedar clavadas en un personaje. [Predeterminado: 0]" />
+		<string id="NMSPR_cxixaO8" text="Límite de cuchillos arrojadizos" />
+		<string id="NMSPR_QoEiO3j" text="Número máximo de cuchillos arrojadizos que pueden quedar clavados en un personaje. [Predeterminado: 20]" />
+		<string id="NMSPR_4MYi200" text="Límite de jabalinas" />
+		<string id="NMSPR_TYMoHnC" text="Número máximo de jabalinas que pueden quedar clavadas en un personaje. [Predeterminado: 0]" />
+		<string id="NMSPR_zz06NDH" text="Límites del escudo" />
+		<string id="NMSPR_DoBTXoR" text="Límite de flechas en el escudo" />
+		<string id="NMSPR_JjTT5lI" text="Número máximo de flechas que pueden quedar clavadas en un escudo. [Predeterminado: 20]" />
+		<string id="NMSPR_wxARRnl" text="Límite de virotes en el escudo" />
+		<string id="NMSPR_YIq5hgC" text="Número máximo de virotes que pueden quedar clavados en un escudo. [Predeterminado: 20]" />
+		<string id="NMSPR_2z7Jqvh" text="Límite de hachas arrojadizas en el escudo" />
+		<string id="NMSPR_IWPvJli" text="Número máximo de hachas arrojadizas que pueden quedar clavadas en un escudo. [Predeterminado: 20]" />
+		<string id="NMSPR_fMBc3oV" text="Límite de cuchillos arrojadizos en el escudo" />
+		<string id="NMSPR_ssa2g0T" text="Número máximo de cuchillos arrojadizos que pueden quedar clavados en un escudo. [Predeterminado: 20]" />
+		<string id="NMSPR_6aV2c4F" text="Límite de jabalinas en el escudo" />
+		<string id="NMSPR_Yu2sfGw" text="Número máximo de jabalinas que pueden quedar clavadas en un escudo. [Predeterminado: 0]" />
+		<string id="NMSPR_aC1wL4D" text="Configuraciones técnicas" />
+		<string id="NMSPR_xEM5QLs" text="Registro para depuración" />
+		<string id="NMSPR_E4vX840" text="Registro para depuración (solo en inglés). [Predeterminado: desactivado]" />
+	</strings>
+</base>

@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+	<tags>
+		<tag language="Français" />
+	</tags>
+	<strings>
+		<string id="NMSPR_kr9HKW2" text="Plus de projectiles plantés Redux" />
+		<string id="NMSPR_rTAJfN7" text="Général" />
+		<string id="NMSPR_xcxM2hk" text="Affecter uniquement le héros principal" />
+		<string id="NMSPR_7qqI0ne" text="Si activé, seul le personnage du joueur (et son bouclier) est affecté. Si désactivé, les limites s'appliquent à tous les agents de la mission. [Par défaut : désactivé]" />
+		<string id="NMSPR_4yOY56o" text="Affecter les boucliers" />
+		<string id="NMSPR_HDQFzqs" text="Applique aussi les limites aux projectiles qui se plantent dans les boucliers. [Par défaut : activé]" />
+		<string id="NMSPR_saaDukV" text="Les coups mortels restent toujours plantés" />
+		<string id="NMSPR_sugoFU1" text="Un projectile qui tue un agent reste toujours planté, quelles que soient les limites. [Par défaut : activé]" />
+		<string id="NMSPR_yq6iVCZ" text="Limites du personnage" />
+		<string id="NMSPR_qpTO6Gg" text="Limite de flèches" />
+		<string id="NMSPR_QEeYHMT" text="Nombre maximal de flèches pouvant rester plantées dans un personnage. [Par défaut : 20]" />
+		<string id="NMSPR_8cC6uYn" text="Limite de carreaux" />
+		<string id="NMSPR_YKKUiXJ" text="Nombre maximal de carreaux pouvant rester plantés dans un personnage. [Par défaut : 20]" />
+		<string id="NMSPR_pZsYpC2" text="Limite de haches de jet" />
+		<string id="NMSPR_MH88aiu" text="Nombre maximal de haches de jet pouvant rester plantées dans un personnage. [Par défaut : 0]" />
+		<string id="NMSPR_cxixaO8" text="Limite de couteaux de lancer" />
+		<string id="NMSPR_QoEiO3j" text="Nombre maximal de couteaux de lancer pouvant rester plantés dans un personnage. [Par défaut : 20]" />
+		<string id="NMSPR_4MYi200" text="Limite de javelots" />
+		<string id="NMSPR_TYMoHnC" text="Nombre maximal de javelots pouvant rester plantés dans un personnage. [Par défaut : 0]" />
+		<string id="NMSPR_zz06NDH" text="Limites du bouclier" />
+		<string id="NMSPR_DoBTXoR" text="Limite de flèches sur le bouclier" />
+		<string id="NMSPR_JjTT5lI" text="Nombre maximal de flèches pouvant rester plantées dans un bouclier. [Par défaut : 20]" />
+		<string id="NMSPR_wxARRnl" text="Limite de carreaux sur le bouclier" />
+		<string id="NMSPR_YIq5hgC" text="Nombre maximal de carreaux pouvant rester plantés dans un bouclier. [Par défaut : 20]" />
+		<string id="NMSPR_2z7Jqvh" text="Limite de haches de jet sur le bouclier" />
+		<string id="NMSPR_IWPvJli" text="Nombre maximal de haches de jet pouvant rester plantées dans un bouclier. [Par défaut : 20]" />
+		<string id="NMSPR_fMBc3oV" text="Limite de couteaux de lancer sur le bouclier" />
+		<string id="NMSPR_ssa2g0T" text="Nombre maximal de couteaux de lancer pouvant rester plantés dans un bouclier. [Par défaut : 20]" />
+		<string id="NMSPR_6aV2c4F" text="Limite de javelots sur le bouclier" />
+		<string id="NMSPR_Yu2sfGw" text="Nombre maximal de javelots pouvant rester plantés dans un bouclier. [Par défaut : 0]" />
+		<string id="NMSPR_aC1wL4D" text="Paramètres techniques" />
+		<string id="NMSPR_xEM5QLs" text="Journalisation pour le débogage" />
+		<string id="NMSPR_E4vX840" text="Journalisation pour le débogage (anglais uniquement). [Par défaut : désactivé]" />
+	</strings>
+</base>

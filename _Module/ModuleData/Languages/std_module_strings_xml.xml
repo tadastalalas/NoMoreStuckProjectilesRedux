@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+	<tags>
+		<tag language="English" />
+	</tags>
+	<strings>
+		<string id="NMSPR_kr9HKW2" text="No More Stuck Projectiles Redux" />
+		<string id="NMSPR_rTAJfN7" text="General" />
+		<string id="NMSPR_xcxM2hk" text="Only Affect Main Hero" />
+		<string id="NMSPR_7qqI0ne" text="If enabled, only the player character (and their shield) is affected. If disabled, the limits apply to every agent in the mission. [Default: false]" />
+		<string id="NMSPR_4yOY56o" text="Affect Shields" />
+		<string id="NMSPR_HDQFzqs" text="Also apply limits to projectiles sticking into shields. [Default: true]" />
+		<string id="NMSPR_saaDukV" text="Fatal Hits Always Stick" />
+		<string id="NMSPR_sugoFU1" text="A projectile that kills an agent will always stick, regardless of limits. [Default: true]" />
+		<string id="NMSPR_yq6iVCZ" text="Character Limits" />
+		<string id="NMSPR_qpTO6Gg" text="Arrow Limit" />
+		<string id="NMSPR_QEeYHMT" text="Maximum number of arrows that can stick to a character. [Default: 20]" />
+		<string id="NMSPR_8cC6uYn" text="Bolt Limit" />
+		<string id="NMSPR_YKKUiXJ" text="Maximum number of bolts that can stick to a character. [Default: 20]" />
+		<string id="NMSPR_pZsYpC2" text="Throwing Axe Limit" />
+		<string id="NMSPR_MH88aiu" text="Maximum number of throwing axes that can stick to a character. [Default: 0]" />
+		<string id="NMSPR_cxixaO8" text="Throwing Knife Limit" />
+		<string id="NMSPR_QoEiO3j" text="Maximum number of throwing knives that can stick to a character. [Default: 20]" />
+		<string id="NMSPR_4MYi200" text="Javelin Limit" />
+		<string id="NMSPR_TYMoHnC" text="Maximum number of javelins that can stick to a character. [Default: 0]" />
+		<string id="NMSPR_zz06NDH" text="Shield Limits" />
+		<string id="NMSPR_DoBTXoR" text="Shield Arrow Limit" />
+		<string id="NMSPR_JjTT5lI" text="Maximum number of arrows that can stick to a shield. [Default: 20]" />
+		<string id="NMSPR_wxARRnl" text="Shield Bolt Limit" />
+		<string id="NMSPR_YIq5hgC" text="Maximum number of bolts that can stick to a shield. [Default: 20]" />
+		<string id="NMSPR_2z7Jqvh" text="Shield Throwing Axe Limit" />
+		<string id="NMSPR_IWPvJli" text="Maximum number of throwing axes that can stick to a shield. [Default: 20]" />
+		<string id="NMSPR_fMBc3oV" text="Shield Throwing Knife Limit" />
+		<string id="NMSPR_ssa2g0T" text="Maximum number of throwing knives that can stick to a shield. [Default: 20]" />
+		<string id="NMSPR_6aV2c4F" text="Shield Javelin Limit" />
+		<string id="NMSPR_Yu2sfGw" text="Maximum number of javelins that can stick to a shield. [Default: 0]" />
+		<string id="NMSPR_aC1wL4D" text="Technical settings" />
+		<string id="NMSPR_xEM5QLs" text="Logging for debugging" />
+		<string id="NMSPR_E4vX840" text="Logging for debugging (English only). [Default: disabled]" />
+	</strings>
+</base>

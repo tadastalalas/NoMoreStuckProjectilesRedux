@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ModConfiguration>
+    <General>
+        <OnlyMainHero>false</OnlyMainHero>
+        <AffectShields>true</AffectShields>
+        <FatalHitsAlwaysStick>true</FatalHitsAlwaysStick>
+    </General>
+    <CharacterLimits>
+        <ArrowLimit>20</ArrowLimit>
+        <BoltLimit>20</BoltLimit>
+        <ThrowingAxeLimit>0</ThrowingAxeLimit>
+        <ThrowingKnifeLimit>20</ThrowingKnifeLimit>
+        <JavelinLimit>0</JavelinLimit>
+    </CharacterLimits>
+    <ShieldLimits>
+        <ShieldArrowLimit>20</ShieldArrowLimit>
+        <ShieldBoltLimit>20</ShieldBoltLimit>
+        <ShieldThrowingAxeLimit>20</ShieldThrowingAxeLimit>
+        <ShieldThrowingKnifeLimit>20</ShieldThrowingKnifeLimit>
+        <ShieldJavelinLimit>0</ShieldJavelinLimit>
+    </ShieldLimits>
+    <TechnicalSettings>
+        <LoggingEnabled>false</LoggingEnabled>
+    </TechnicalSettings>
+</ModConfiguration>

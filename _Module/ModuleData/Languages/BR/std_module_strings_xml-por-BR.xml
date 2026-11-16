@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+	<tags>
+		<tag language="Português (BR)" />
+	</tags>
+	<strings>
+		<string id="NMSPR_kr9HKW2" text="Sem Mais Projéteis Presos Redux" />
+		<string id="NMSPR_rTAJfN7" text="Geral" />
+		<string id="NMSPR_xcxM2hk" text="Afetar Apenas o Herói Principal" />
+		<string id="NMSPR_7qqI0ne" text="Se habilitado, apenas o personagem do jogador (e seu escudo) é afetado. Se desabilitado, os limites se aplicam a todos os agentes na missão. [Padrão: desabilitado]" />
+		<string id="NMSPR_4yOY56o" text="Afetar Escudos" />
+		<string id="NMSPR_HDQFzqs" text="Também aplica os limites a projéteis que ficam presos em escudos. [Padrão: habilitado]" />
+		<string id="NMSPR_saaDukV" text="Golpes Fatais Sempre Ficam Presos" />
+		<string id="NMSPR_sugoFU1" text="Um projétil que mata um agente sempre fica preso, independentemente dos limites. [Padrão: habilitado]" />
+		<string id="NMSPR_yq6iVCZ" text="Limites do Personagem" />
+		<string id="NMSPR_qpTO6Gg" text="Limite de Flechas" />
+		<string id="NMSPR_QEeYHMT" text="Número máximo de flechas que podem ficar presas em um personagem. [Padrão: 20]" />
+		<string id="NMSPR_8cC6uYn" text="Limite de Virotes" />
+		<string id="NMSPR_YKKUiXJ" text="Número máximo de virotes que podem ficar presos em um personagem. [Padrão: 20]" />
+		<string id="NMSPR_pZsYpC2" text="Limite de Machados de Arremesso" />
+		<string id="NMSPR_MH88aiu" text="Número máximo de machados de arremesso que podem ficar presos em um personagem. [Padrão: 0]" />
+		<string id="NMSPR_cxixaO8" text="Limite de Facas de Arremesso" />
+		<string id="NMSPR_QoEiO3j" text="Número máximo de facas de arremesso que podem ficar presas em um personagem. [Padrão: 20]" />
+		<string id="NMSPR_4MYi200" text="Limite de Dardos" />
+		<string id="NMSPR_TYMoHnC" text="Número máximo de dardos que podem ficar presos em um personagem. [Padrão: 0]" />
+		<string id="NMSPR_zz06NDH" text="Limites do Escudo" />
+		<string id="NMSPR_DoBTXoR" text="Limite de Flechas no Escudo" />
+		<string id="NMSPR_JjTT5lI" text="Número máximo de flechas que podem ficar presas em um escudo. [Padrão: 20]" />
+		<string id="NMSPR_wxARRnl" text="Limite de Virotes no Escudo" />
+		<string id="NMSPR_YIq5hgC" text="Número máximo de virotes que podem ficar presos em um escudo. [Padrão: 20]" />
+		<string id="NMSPR_2z7Jqvh" text="Limite de Machados de Arremesso no Escudo" />
+		<string id="NMSPR_IWPvJli" text="Número máximo de machados de arremesso que podem ficar presos em um escudo. [Padrão: 20]" />
+		<string id="NMSPR_fMBc3oV" text="Limite de Facas de Arremesso no Escudo" />
+		<string id="NMSPR_ssa2g0T" text="Número máximo de facas de arremesso que podem ficar presas em um escudo. [Padrão: 20]" />
+		<string id="NMSPR_6aV2c4F" text="Limite de Dardos no Escudo" />
+		<string id="NMSPR_Yu2sfGw" text="Número máximo de dardos que podem ficar presos em um escudo. [Padrão: 0]" />
+		<string id="NMSPR_aC1wL4D" text="Configurações técnicas" />
+		<string id="NMSPR_xEM5QLs" text="Registro para depuração" />
+		<string id="NMSPR_E4vX840" text="Registro para depuração (somente em inglês). [Padrão: desabilitado]" />
+	</strings>
+</base>

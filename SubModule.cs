@@ -1,47 +1,46 @@
-﻿using HarmonyLib;
+using HarmonyLib;
+using NoMoreStuckProjectilesRedux.Core;
+using NoMoreStuckProjectilesRedux.Patches;
+using TaleWorlds.Core;
 using TaleWorlds.MountAndBlade;
 
-namespace NoMoreStuckProjectilesRedux
+namespace NoMoreStuckProjectilesRedux;
+
+public class SubModule : MBSubModuleBase
 {
-    public class SubModule : MBSubModuleBase
+    private Harmony? _harmony;
+    private bool _patched;
+
+    // Every game (campaign and custom battle): the mod works in any mission.
+    protected override void OnGameStart(Game game, IGameStarter gameStarterObject)
     {
-        private const string HarmonyId = "NoMoreStuckProjectilesRedux";
+        base.OnGameStart(game, gameStarterObject);
+        ModSettings.Reload();
+    }
 
-        private Harmony? _harmony;
-        private bool _patched;
+    // Patched here, not in OnSubModuleLoad: patching that early made projectiles look like meat since game 1.3.0.
+    protected override void OnBeforeInitialModuleScreenSetAsRoot()
+    {
+        base.OnBeforeInitialModuleScreenSetAsRoot();
 
-        protected override void OnSubModuleLoad()
-        {
-            base.OnSubModuleLoad();
-            // Intentionally do NOT PatchAll here.
-            // Patching Agent methods this early triggers the "meat bullet" projectile
-            // bug introduced around Bannerlord 1.3.0. Defer to OnBeforeInitialModuleScreenSetAsRoot.
-        }
+        if (_patched) return;
 
-        protected override void OnBeforeInitialModuleScreenSetAsRoot()
-        {
-            base.OnBeforeInitialModuleScreenSetAsRoot();
+        _harmony = new Harmony(ModInfo.HarmonyId);
+        // Assembly passed explicitly: the no-argument PatchAll() takes it from the call stack, which under the
+        // module loader can be the loader's assembly, so no patch would be applied.
+        _harmony.PatchAll(typeof(SubModule).Assembly);
+        _patched = true;
+        MissionPatch.LogMissingMembers();
+    }
 
-            if (_patched)
-            {
-                return;
-            }
+    protected override void OnSubModuleUnloaded()
+    {
+        base.OnSubModuleUnloaded();
 
-            _harmony = new Harmony(HarmonyId);
-            _harmony.PatchAll();
-            _patched = true;
-        }
+        if (!_patched) return;
 
-        protected override void OnSubModuleUnloaded()
-        {
-            base.OnSubModuleUnloaded();
-
-            if (_patched)
-            {
-                _harmony?.UnpatchAll(HarmonyId);
-                _harmony = null;
-                _patched = false;
-            }
-        }
+        _harmony?.UnpatchAll(ModInfo.HarmonyId);
+        _harmony = null;
+        _patched = false;
     }
 }

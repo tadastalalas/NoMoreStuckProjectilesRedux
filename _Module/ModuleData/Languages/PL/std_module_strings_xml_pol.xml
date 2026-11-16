@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+	<tags>
+		<tag language="Polski" />
+	</tags>
+	<strings>
+		<string id="NMSPR_kr9HKW2" text="Koniec z wbitymi pociskami Redux" />
+		<string id="NMSPR_rTAJfN7" text="Ogólne" />
+		<string id="NMSPR_xcxM2hk" text="Dotyczy tylko głównego bohatera" />
+		<string id="NMSPR_7qqI0ne" text="Po włączeniu dotyczy tylko postaci gracza (i jej tarczy). Po wyłączeniu limity obowiązują każdą jednostkę w misji. [Domyślnie: wyłączone]" />
+		<string id="NMSPR_4yOY56o" text="Dotyczy tarcz" />
+		<string id="NMSPR_HDQFzqs" text="Stosuje limity także do pocisków wbijających się w tarcze. [Domyślnie: włączone]" />
+		<string id="NMSPR_saaDukV" text="Śmiertelne trafienia zawsze się wbijają" />
+		<string id="NMSPR_sugoFU1" text="Pocisk, który zabija jednostkę, zawsze pozostaje wbity, niezależnie od limitów. [Domyślnie: włączone]" />
+		<string id="NMSPR_yq6iVCZ" text="Limity postaci" />
+		<string id="NMSPR_qpTO6Gg" text="Limit strzał" />
+		<string id="NMSPR_QEeYHMT" text="Maksymalna liczba strzał, które mogą wbić się w postać. [Domyślnie: 20]" />
+		<string id="NMSPR_8cC6uYn" text="Limit bełtów" />
+		<string id="NMSPR_YKKUiXJ" text="Maksymalna liczba bełtów, które mogą wbić się w postać. [Domyślnie: 20]" />
+		<string id="NMSPR_pZsYpC2" text="Limit toporków do rzucania" />
+		<string id="NMSPR_MH88aiu" text="Maksymalna liczba toporków do rzucania, które mogą wbić się w postać. [Domyślnie: 0]" />
+		<string id="NMSPR_cxixaO8" text="Limit noży do rzucania" />
+		<string id="NMSPR_QoEiO3j" text="Maksymalna liczba noży do rzucania, które mogą wbić się w postać. [Domyślnie: 20]" />
+		<string id="NMSPR_4MYi200" text="Limit oszczepów" />
+		<string id="NMSPR_TYMoHnC" text="Maksymalna liczba oszczepów, które mogą wbić się w postać. [Domyślnie: 0]" />
+		<string id="NMSPR_zz06NDH" text="Limity tarczy" />
+		<string id="NMSPR_DoBTXoR" text="Limit strzał w tarczy" />
+		<string id="NMSPR_JjTT5lI" text="Maksymalna liczba strzał, które mogą wbić się w tarczę. [Domyślnie: 20]" />
+		<string id="NMSPR_wxARRnl" text="Limit bełtów w tarczy" />
+		<string id="NMSPR_YIq5hgC" text="Maksymalna liczba bełtów, które mogą wbić się w tarczę. [Domyślnie: 20]" />
+		<string id="NMSPR_2z7Jqvh" text="Limit toporków do rzucania w tarczy" />
+		<string id="NMSPR_IWPvJli" text="Maksymalna liczba toporków do rzucania, które mogą wbić się w tarczę. [Domyślnie: 20]" />
+		<string id="NMSPR_fMBc3oV" text="Limit noży do rzucania w tarczy" />
+		<string id="NMSPR_ssa2g0T" text="Maksymalna liczba noży do rzucania, które mogą wbić się w tarczę. [Domyślnie: 20]" />
+		<string id="NMSPR_6aV2c4F" text="Limit oszczepów w tarczy" />
+		<string id="NMSPR_Yu2sfGw" text="Maksymalna liczba oszczepów, które mogą wbić się w tarczę. [Domyślnie: 0]" />
+		<string id="NMSPR_aC1wL4D" text="Ustawienia techniczne" />
+		<string id="NMSPR_xEM5QLs" text="Rejestrowanie do debugowania" />
+		<string id="NMSPR_E4vX840" text="Rejestrowanie do debugowania (tylko w języku angielskim). [Domyślnie: wyłączone]" />
+	</strings>
+</base>

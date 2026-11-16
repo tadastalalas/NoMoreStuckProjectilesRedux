@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+	<tags>
+		<tag language="Deutsch" />
+	</tags>
+	<strings>
+		<string id="NMSPR_kr9HKW2" text="Keine feststeckenden Projektile mehr Redux" />
+		<string id="NMSPR_rTAJfN7" text="Allgemein" />
+		<string id="NMSPR_xcxM2hk" text="Nur den Haupthelden betreffen" />
+		<string id="NMSPR_7qqI0ne" text="Wenn aktiviert, ist nur der Spielercharakter (und sein Schild) betroffen. Wenn deaktiviert, gelten die Limits für jeden Agenten in der Mission. [Standard: deaktiviert]" />
+		<string id="NMSPR_4yOY56o" text="Schilde betreffen" />
+		<string id="NMSPR_HDQFzqs" text="Die Limits auch auf Projektile anwenden, die in Schilden stecken bleiben. [Standard: aktiviert]" />
+		<string id="NMSPR_saaDukV" text="Tödliche Treffer bleiben immer stecken" />
+		<string id="NMSPR_sugoFU1" text="Ein Projektil, das einen Agenten tötet, bleibt unabhängig von den Limits immer stecken. [Standard: aktiviert]" />
+		<string id="NMSPR_yq6iVCZ" text="Charakterlimits" />
+		<string id="NMSPR_qpTO6Gg" text="Pfeillimit" />
+		<string id="NMSPR_QEeYHMT" text="Maximale Anzahl an Pfeilen, die in einem Charakter stecken bleiben können. [Standard: 20]" />
+		<string id="NMSPR_8cC6uYn" text="Bolzenlimit" />
+		<string id="NMSPR_YKKUiXJ" text="Maximale Anzahl an Bolzen, die in einem Charakter stecken bleiben können. [Standard: 20]" />
+		<string id="NMSPR_pZsYpC2" text="Wurfaxtlimit" />
+		<string id="NMSPR_MH88aiu" text="Maximale Anzahl an Wurfäxten, die in einem Charakter stecken bleiben können. [Standard: 0]" />
+		<string id="NMSPR_cxixaO8" text="Wurfmesserlimit" />
+		<string id="NMSPR_QoEiO3j" text="Maximale Anzahl an Wurfmessern, die in einem Charakter stecken bleiben können. [Standard: 20]" />
+		<string id="NMSPR_4MYi200" text="Wurfspeerlimit" />
+		<string id="NMSPR_TYMoHnC" text="Maximale Anzahl an Wurfspeeren, die in einem Charakter stecken bleiben können. [Standard: 0]" />
+		<string id="NMSPR_zz06NDH" text="Schildlimits" />
+		<string id="NMSPR_DoBTXoR" text="Schild-Pfeillimit" />
+		<string id="NMSPR_JjTT5lI" text="Maximale Anzahl an Pfeilen, die in einem Schild stecken bleiben können. [Standard: 20]" />
+		<string id="NMSPR_wxARRnl" text="Schild-Bolzenlimit" />
+		<string id="NMSPR_YIq5hgC" text="Maximale Anzahl an Bolzen, die in einem Schild stecken bleiben können. [Standard: 20]" />
+		<string id="NMSPR_2z7Jqvh" text="Schild-Wurfaxtlimit" />
+		<string id="NMSPR_IWPvJli" text="Maximale Anzahl an Wurfäxten, die in einem Schild stecken bleiben können. [Standard: 20]" />
+		<string id="NMSPR_fMBc3oV" text="Schild-Wurfmesserlimit" />
+		<string id="NMSPR_ssa2g0T" text="Maximale Anzahl an Wurfmessern, die in einem Schild stecken bleiben können. [Standard: 20]" />
+		<string id="NMSPR_6aV2c4F" text="Schild-Wurfspeerlimit" />
+		<string id="NMSPR_Yu2sfGw" text="Maximale Anzahl an Wurfspeeren, die in einem Schild stecken bleiben können. [Standard: 0]" />
+		<string id="NMSPR_aC1wL4D" text="Technische Einstellungen" />
+		<string id="NMSPR_xEM5QLs" text="Protokollierung für Debugging" />
+		<string id="NMSPR_E4vX840" text="Protokollierung für Debugging (nur Englisch). [Standard: deaktiviert]" />
+	</strings>
+</base>

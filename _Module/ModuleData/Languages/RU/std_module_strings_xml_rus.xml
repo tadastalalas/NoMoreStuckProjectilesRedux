@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+	<tags>
+		<tag language="Русский" />
+	</tags>
+	<strings>
+		<string id="NMSPR_kr9HKW2" text="Больше никаких застрявших снарядов Redux" />
+		<string id="NMSPR_rTAJfN7" text="Общие" />
+		<string id="NMSPR_xcxM2hk" text="Только главный герой" />
+		<string id="NMSPR_7qqI0ne" text="Если включено, затрагивается только персонаж игрока (и его щит). Если отключено, ограничения применяются ко всем бойцам в миссии. [По умолчанию: отключено]" />
+		<string id="NMSPR_4yOY56o" text="Затрагивать щиты" />
+		<string id="NMSPR_HDQFzqs" text="Также применять ограничения к снарядам, застревающим в щитах. [По умолчанию: включено]" />
+		<string id="NMSPR_saaDukV" text="Смертельные попадания всегда застревают" />
+		<string id="NMSPR_sugoFU1" text="Снаряд, убивший бойца, всегда остаётся в нём независимо от ограничений. [По умолчанию: включено]" />
+		<string id="NMSPR_yq6iVCZ" text="Ограничения для персонажа" />
+		<string id="NMSPR_qpTO6Gg" text="Лимит стрел" />
+		<string id="NMSPR_QEeYHMT" text="Максимальное количество стрел, которые могут застрять в персонаже. [По умолчанию: 20]" />
+		<string id="NMSPR_8cC6uYn" text="Лимит болтов" />
+		<string id="NMSPR_YKKUiXJ" text="Максимальное количество болтов, которые могут застрять в персонаже. [По умолчанию: 20]" />
+		<string id="NMSPR_pZsYpC2" text="Лимит метательных топоров" />
+		<string id="NMSPR_MH88aiu" text="Максимальное количество метательных топоров, которые могут застрять в персонаже. [По умолчанию: 0]" />
+		<string id="NMSPR_cxixaO8" text="Лимит метательных ножей" />
+		<string id="NMSPR_QoEiO3j" text="Максимальное количество метательных ножей, которые могут застрять в персонаже. [По умолчанию: 20]" />
+		<string id="NMSPR_4MYi200" text="Лимит дротиков" />
+		<string id="NMSPR_TYMoHnC" text="Максимальное количество дротиков, которые могут застрять в персонаже. [По умолчанию: 0]" />
+		<string id="NMSPR_zz06NDH" text="Ограничения для щита" />
+		<string id="NMSPR_DoBTXoR" text="Лимит стрел в щите" />
+		<string id="NMSPR_JjTT5lI" text="Максимальное количество стрел, которые могут застрять в щите. [По умолчанию: 20]" />
+		<string id="NMSPR_wxARRnl" text="Лимит болтов в щите" />
+		<string id="NMSPR_YIq5hgC" text="Максимальное количество болтов, которые могут застрять в щите. [По умолчанию: 20]" />
+		<string id="NMSPR_2z7Jqvh" text="Лимит метательных топоров в щите" />
+		<string id="NMSPR_IWPvJli" text="Максимальное количество метательных топоров, которые могут застрять в щите. [По умолчанию: 20]" />
+		<string id="NMSPR_fMBc3oV" text="Лимит метательных ножей в щите" />
+		<string id="NMSPR_ssa2g0T" text="Максимальное количество метательных ножей, которые могут застрять в щите. [По умолчанию: 20]" />
+		<string id="NMSPR_6aV2c4F" text="Лимит дротиков в щите" />
+		<string id="NMSPR_Yu2sfGw" text="Максимальное количество дротиков, которые могут застрять в щите. [По умолчанию: 0]" />
+		<string id="NMSPR_aC1wL4D" text="Технические настройки" />
+		<string id="NMSPR_xEM5QLs" text="Логирование для отладки" />
+		<string id="NMSPR_E4vX840" text="Логирование для отладки (только на английском). [По умолчанию: отключено]" />
+	</strings>
+</base>

@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+	<tags>
+		<tag language="Türkçe" />
+	</tags>
+	<strings>
+		<string id="NMSPR_kr9HKW2" text="Artık Saplanmış Mermi Yok Redux" />
+		<string id="NMSPR_rTAJfN7" text="Genel" />
+		<string id="NMSPR_xcxM2hk" text="Yalnızca Ana Kahramanı Etkile" />
+		<string id="NMSPR_7qqI0ne" text="Etkinse yalnızca oyuncu karakteri (ve kalkanı) etkilenir. Devre dışıysa sınırlar görevdeki her birime uygulanır. [Varsayılan: devre dışı]" />
+		<string id="NMSPR_4yOY56o" text="Kalkanları Etkile" />
+		<string id="NMSPR_HDQFzqs" text="Sınırları kalkanlara saplanan mermilere de uygular. [Varsayılan: etkin]" />
+		<string id="NMSPR_saaDukV" text="Öldürücü Vuruşlar Her Zaman Saplanır" />
+		<string id="NMSPR_sugoFU1" text="Bir birimi öldüren mermi, sınırlardan bağımsız olarak her zaman saplı kalır. [Varsayılan: etkin]" />
+		<string id="NMSPR_yq6iVCZ" text="Karakter Sınırları" />
+		<string id="NMSPR_qpTO6Gg" text="Ok Sınırı" />
+		<string id="NMSPR_QEeYHMT" text="Bir karaktere saplanabilecek en fazla ok sayısı. [Varsayılan: 20]" />
+		<string id="NMSPR_8cC6uYn" text="Arbalet Oku Sınırı" />
+		<string id="NMSPR_YKKUiXJ" text="Bir karaktere saplanabilecek en fazla arbalet oku sayısı. [Varsayılan: 20]" />
+		<string id="NMSPR_pZsYpC2" text="Fırlatma Baltası Sınırı" />
+		<string id="NMSPR_MH88aiu" text="Bir karaktere saplanabilecek en fazla fırlatma baltası sayısı. [Varsayılan: 0]" />
+		<string id="NMSPR_cxixaO8" text="Fırlatma Bıçağı Sınırı" />
+		<string id="NMSPR_QoEiO3j" text="Bir karaktere saplanabilecek en fazla fırlatma bıçağı sayısı. [Varsayılan: 20]" />
+		<string id="NMSPR_4MYi200" text="Cirit Sınırı" />
+		<string id="NMSPR_TYMoHnC" text="Bir karaktere saplanabilecek en fazla cirit sayısı. [Varsayılan: 0]" />
+		<string id="NMSPR_zz06NDH" text="Kalkan Sınırları" />
+		<string id="NMSPR_DoBTXoR" text="Kalkan Ok Sınırı" />
+		<string id="NMSPR_JjTT5lI" text="Bir kalkana saplanabilecek en fazla ok sayısı. [Varsayılan: 20]" />
+		<string id="NMSPR_wxARRnl" text="Kalkan Arbalet Oku Sınırı" />
+		<string id="NMSPR_YIq5hgC" text="Bir kalkana saplanabilecek en fazla arbalet oku sayısı. [Varsayılan: 20]" />
+		<string id="NMSPR_2z7Jqvh" text="Kalkan Fırlatma Baltası Sınırı" />
+		<string id="NMSPR_IWPvJli" text="Bir kalkana saplanabilecek en fazla fırlatma baltası sayısı. [Varsayılan: 20]" />
+		<string id="NMSPR_fMBc3oV" text="Kalkan Fırlatma Bıçağı Sınırı" />
+		<string id="NMSPR_ssa2g0T" text="Bir kalkana saplanabilecek en fazla fırlatma bıçağı sayısı. [Varsayılan: 20]" />
+		<string id="NMSPR_6aV2c4F" text="Kalkan Cirit Sınırı" />
+		<string id="NMSPR_Yu2sfGw" text="Bir kalkana saplanabilecek en fazla cirit sayısı. [Varsayılan: 0]" />
+		<string id="NMSPR_aC1wL4D" text="Teknik ayarlar" />
+		<string id="NMSPR_xEM5QLs" text="Hata ayıklama için günlük kaydı" />
+		<string id="NMSPR_E4vX840" text="Hata ayıklama için günlük kaydı (yalnızca İngilizce). [Varsayılan: devre dışı]" />
+	</strings>
+</base>

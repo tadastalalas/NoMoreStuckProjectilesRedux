@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+	<tags>
+		<tag language="日本語" />
+	</tags>
+	<strings>
+		<string id="NMSPR_kr9HKW2" text="刺さったままの飛び道具をなくす Redux" />
+		<string id="NMSPR_rTAJfN7" text="一般" />
+		<string id="NMSPR_xcxM2hk" text="主人公のみに適用" />
+		<string id="NMSPR_7qqI0ne" text="有効にすると、プレイヤーキャラクター（とその盾）のみが対象になります。無効にすると、ミッション内のすべてのユニットに制限が適用されます。[デフォルト: 無効]" />
+		<string id="NMSPR_4yOY56o" text="盾にも適用" />
+		<string id="NMSPR_HDQFzqs" text="盾に刺さる飛び道具にも制限を適用します。[デフォルト: 有効]" />
+		<string id="NMSPR_saaDukV" text="致命打は常に刺さる" />
+		<string id="NMSPR_sugoFU1" text="ユニットを倒した飛び道具は、制限に関係なく常に刺さったままになります。[デフォルト: 有効]" />
+		<string id="NMSPR_yq6iVCZ" text="キャラクターの上限" />
+		<string id="NMSPR_qpTO6Gg" text="矢の上限" />
+		<string id="NMSPR_QEeYHMT" text="キャラクターに刺さったままにできる矢の最大数。[デフォルト: 20]" />
+		<string id="NMSPR_8cC6uYn" text="ボルトの上限" />
+		<string id="NMSPR_YKKUiXJ" text="キャラクターに刺さったままにできるボルトの最大数。[デフォルト: 20]" />
+		<string id="NMSPR_pZsYpC2" text="投げ斧の上限" />
+		<string id="NMSPR_MH88aiu" text="キャラクターに刺さったままにできる投げ斧の最大数。[デフォルト: 0]" />
+		<string id="NMSPR_cxixaO8" text="投げナイフの上限" />
+		<string id="NMSPR_QoEiO3j" text="キャラクターに刺さったままにできる投げナイフの最大数。[デフォルト: 20]" />
+		<string id="NMSPR_4MYi200" text="投げ槍の上限" />
+		<string id="NMSPR_TYMoHnC" text="キャラクターに刺さったままにできる投げ槍の最大数。[デフォルト: 0]" />
+		<string id="NMSPR_zz06NDH" text="盾の上限" />
+		<string id="NMSPR_DoBTXoR" text="盾の矢の上限" />
+		<string id="NMSPR_JjTT5lI" text="盾に刺さったままにできる矢の最大数。[デフォルト: 20]" />
+		<string id="NMSPR_wxARRnl" text="盾のボルトの上限" />
+		<string id="NMSPR_YIq5hgC" text="盾に刺さったままにできるボルトの最大数。[デフォルト: 20]" />
+		<string id="NMSPR_2z7Jqvh" text="盾の投げ斧の上限" />
+		<string id="NMSPR_IWPvJli" text="盾に刺さったままにできる投げ斧の最大数。[デフォルト: 20]" />
+		<string id="NMSPR_fMBc3oV" text="盾の投げナイフの上限" />
+		<string id="NMSPR_ssa2g0T" text="盾に刺さったままにできる投げナイフの最大数。[デフォルト: 20]" />
+		<string id="NMSPR_6aV2c4F" text="盾の投げ槍の上限" />
+		<string id="NMSPR_Yu2sfGw" text="盾に刺さったままにできる投げ槍の最大数。[デフォルト: 0]" />
+		<string id="NMSPR_aC1wL4D" text="技術設定" />
+		<string id="NMSPR_xEM5QLs" text="デバッグ用ログ" />
+		<string id="NMSPR_E4vX840" text="デバッグ用ログ（英語のみ）。[デフォルト: 無効]" />
+	</strings>
+</base>

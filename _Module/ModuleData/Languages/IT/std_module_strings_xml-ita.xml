@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+	<tags>
+		<tag language="Italiano" />
+	</tags>
+	<strings>
+		<string id="NMSPR_kr9HKW2" text="Niente più proiettili conficcati Redux" />
+		<string id="NMSPR_rTAJfN7" text="Generale" />
+		<string id="NMSPR_xcxM2hk" text="Influenza solo l'eroe principale" />
+		<string id="NMSPR_7qqI0ne" text="Se abilitato, viene influenzato solo il personaggio del giocatore (e il suo scudo). Se disabilitato, i limiti si applicano a ogni agente nella missione. [Predefinito: disabilitato]" />
+		<string id="NMSPR_4yOY56o" text="Influenza gli scudi" />
+		<string id="NMSPR_HDQFzqs" text="Applica i limiti anche ai proiettili che si conficcano negli scudi. [Predefinito: abilitato]" />
+		<string id="NMSPR_saaDukV" text="I colpi fatali restano sempre conficcati" />
+		<string id="NMSPR_sugoFU1" text="Un proiettile che uccide un agente resta sempre conficcato, indipendentemente dai limiti. [Predefinito: abilitato]" />
+		<string id="NMSPR_yq6iVCZ" text="Limiti del personaggio" />
+		<string id="NMSPR_qpTO6Gg" text="Limite frecce" />
+		<string id="NMSPR_QEeYHMT" text="Numero massimo di frecce che possono restare conficcate in un personaggio. [Predefinito: 20]" />
+		<string id="NMSPR_8cC6uYn" text="Limite dardi" />
+		<string id="NMSPR_YKKUiXJ" text="Numero massimo di dardi che possono restare conficcati in un personaggio. [Predefinito: 20]" />
+		<string id="NMSPR_pZsYpC2" text="Limite asce da lancio" />
+		<string id="NMSPR_MH88aiu" text="Numero massimo di asce da lancio che possono restare conficcate in un personaggio. [Predefinito: 0]" />
+		<string id="NMSPR_cxixaO8" text="Limite coltelli da lancio" />
+		<string id="NMSPR_QoEiO3j" text="Numero massimo di coltelli da lancio che possono restare conficcati in un personaggio. [Predefinito: 20]" />
+		<string id="NMSPR_4MYi200" text="Limite giavellotti" />
+		<string id="NMSPR_TYMoHnC" text="Numero massimo di giavellotti che possono restare conficcati in un personaggio. [Predefinito: 0]" />
+		<string id="NMSPR_zz06NDH" text="Limiti dello scudo" />
+		<string id="NMSPR_DoBTXoR" text="Limite frecce sullo scudo" />
+		<string id="NMSPR_JjTT5lI" text="Numero massimo di frecce che possono restare conficcate in uno scudo. [Predefinito: 20]" />
+		<string id="NMSPR_wxARRnl" text="Limite dardi sullo scudo" />
+		<string id="NMSPR_YIq5hgC" text="Numero massimo di dardi che possono restare conficcati in uno scudo. [Predefinito: 20]" />
+		<string id="NMSPR_2z7Jqvh" text="Limite asce da lancio sullo scudo" />
+		<string id="NMSPR_IWPvJli" text="Numero massimo di asce da lancio che possono restare conficcate in uno scudo. [Predefinito: 20]" />
+		<string id="NMSPR_fMBc3oV" text="Limite coltelli da lancio sullo scudo" />
+		<string id="NMSPR_ssa2g0T" text="Numero massimo di coltelli da lancio che possono restare conficcati in uno scudo. [Predefinito: 20]" />
+		<string id="NMSPR_6aV2c4F" text="Limite giavellotti sullo scudo" />
+		<string id="NMSPR_Yu2sfGw" text="Numero massimo di giavellotti che possono restare conficcati in uno scudo. [Predefinito: 0]" />
+		<string id="NMSPR_aC1wL4D" text="Impostazioni tecniche" />
+		<string id="NMSPR_xEM5QLs" text="Registrazione per il debug" />
+		<string id="NMSPR_E4vX840" text="Registrazione per il debug (solo in inglese). [Predefinito: disabilitato]" />
+	</strings>
+</base>
