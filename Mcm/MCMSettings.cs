@@ -2,10 +2,11 @@ using MCM.Abstractions.Attributes;
 using MCM.Abstractions.Attributes.v2;
 using MCM.Abstractions.Base.Global;
 using NoMoreStuckProjectilesRedux.Core;
+using NoMoreStuckProjectilesRedux.Data;
 
-namespace NoMoreStuckProjectilesRedux.Data;
+namespace NoMoreStuckProjectilesRedux.Mcm;
 
-// Used only when MCM is loaded. The only file that may use MCM types.
+// Compiled into NoMoreStuckProjectilesRedux.MCM.dll (Mcm.targets), which is loaded only when MCM is active. MCM types belong only in this folder.
 internal class MCMSettings : AttributeGlobalSettings<MCMSettings>
 {
     // Released Id and save format: changing either resets every player's saved settings.

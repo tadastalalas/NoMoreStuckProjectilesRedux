@@ -1,7 +1,5 @@
 using System;
 using System.IO;
-using System.Reflection;
-using System.Runtime.CompilerServices;
 using System.Text;
 using System.Xml;
 using System.Xml.Linq;
@@ -14,53 +12,51 @@ namespace NoMoreStuckProjectilesRedux.Core;
 // The only place mod code reads settings from. MCM loaded -> MCM. MCM not loaded -> ModConfiguration.xml.
 internal static class ModSettings
 {
-    private const string McmAssemblyName = "MCMv5";
-
     private static ModConfiguration _xml = new();
     private static XmlSerializer? _serializer;
-    private static bool _useMcm;
+    private static McmBridge? _mcm;
 
-    internal static bool OnlyMainHero => _useMcm ? McmOnlyMainHero() : _xml.General.OnlyMainHero;
+    internal static bool OnlyMainHero => _mcm != null ? _mcm.OnlyMainHero() : _xml.General.OnlyMainHero;
 
-    internal static bool AffectShields => _useMcm ? McmAffectShields() : _xml.General.AffectShields;
+    internal static bool AffectShields => _mcm != null ? _mcm.AffectShields() : _xml.General.AffectShields;
 
-    internal static bool FatalHitsAlwaysStick => _useMcm ? McmFatalHitsAlwaysStick() : _xml.General.FatalHitsAlwaysStick;
+    internal static bool FatalHitsAlwaysStick => _mcm != null ? _mcm.FatalHitsAlwaysStick() : _xml.General.FatalHitsAlwaysStick;
 
-    internal static int ArrowLimit => _useMcm ? McmArrowLimit() : _xml.CharacterLimits.ArrowLimit;
+    internal static int ArrowLimit => _mcm != null ? _mcm.ArrowLimit() : _xml.CharacterLimits.ArrowLimit;
 
-    internal static int BoltLimit => _useMcm ? McmBoltLimit() : _xml.CharacterLimits.BoltLimit;
+    internal static int BoltLimit => _mcm != null ? _mcm.BoltLimit() : _xml.CharacterLimits.BoltLimit;
 
-    internal static int ThrowingAxeLimit => _useMcm ? McmThrowingAxeLimit() : _xml.CharacterLimits.ThrowingAxeLimit;
+    internal static int ThrowingAxeLimit => _mcm != null ? _mcm.ThrowingAxeLimit() : _xml.CharacterLimits.ThrowingAxeLimit;
 
-    internal static int ThrowingKnifeLimit => _useMcm ? McmThrowingKnifeLimit() : _xml.CharacterLimits.ThrowingKnifeLimit;
+    internal static int ThrowingKnifeLimit => _mcm != null ? _mcm.ThrowingKnifeLimit() : _xml.CharacterLimits.ThrowingKnifeLimit;
 
-    internal static int JavelinLimit => _useMcm ? McmJavelinLimit() : _xml.CharacterLimits.JavelinLimit;
+    internal static int JavelinLimit => _mcm != null ? _mcm.JavelinLimit() : _xml.CharacterLimits.JavelinLimit;
 
-    internal static int ShieldArrowLimit => _useMcm ? McmShieldArrowLimit() : _xml.ShieldLimits.ShieldArrowLimit;
+    internal static int ShieldArrowLimit => _mcm != null ? _mcm.ShieldArrowLimit() : _xml.ShieldLimits.ShieldArrowLimit;
 
-    internal static int ShieldBoltLimit => _useMcm ? McmShieldBoltLimit() : _xml.ShieldLimits.ShieldBoltLimit;
+    internal static int ShieldBoltLimit => _mcm != null ? _mcm.ShieldBoltLimit() : _xml.ShieldLimits.ShieldBoltLimit;
 
-    internal static int ShieldThrowingAxeLimit => _useMcm ? McmShieldThrowingAxeLimit() : _xml.ShieldLimits.ShieldThrowingAxeLimit;
+    internal static int ShieldThrowingAxeLimit => _mcm != null ? _mcm.ShieldThrowingAxeLimit() : _xml.ShieldLimits.ShieldThrowingAxeLimit;
 
-    internal static int ShieldThrowingKnifeLimit => _useMcm ? McmShieldThrowingKnifeLimit() : _xml.ShieldLimits.ShieldThrowingKnifeLimit;
+    internal static int ShieldThrowingKnifeLimit => _mcm != null ? _mcm.ShieldThrowingKnifeLimit() : _xml.ShieldLimits.ShieldThrowingKnifeLimit;
 
-    internal static int ShieldJavelinLimit => _useMcm ? McmShieldJavelinLimit() : _xml.ShieldLimits.ShieldJavelinLimit;
+    internal static int ShieldJavelinLimit => _mcm != null ? _mcm.ShieldJavelinLimit() : _xml.ShieldLimits.ShieldJavelinLimit;
 
-    internal static bool LoggingEnabled => _useMcm ? McmLoggingEnabled() : _xml.TechnicalSettings.LoggingEnabled;
+    internal static bool LoggingEnabled => _mcm != null ? _mcm.LoggingEnabled() : _xml.TechnicalSettings.LoggingEnabled;
 
     private static XmlSerializer Serializer => _serializer ??= new XmlSerializer(typeof(ModConfiguration));
 
     // Called on every game start (campaign and custom battle).
     internal static void Reload()
     {
-        _useMcm = false;
+        _mcm = null;
         _xml = new ModConfiguration();
 
-        if (IsMcmLoaded())
+        if (McmBridge.Current is { } mcm)
         {
-            if (McmHasSettings())
+            if (mcm.HasSettings())
             {
-                _useMcm = true;
+                _mcm = mcm;
                 return;
             }
 
@@ -69,64 +65,6 @@ internal static class ModSettings
 
         _xml = LoadFromFile();
     }
-
-    private static bool IsMcmLoaded()
-    {
-        Assembly[] assemblies = AppDomain.CurrentDomain.GetAssemblies();
-        for (int i = 0; i < assemblies.Length; i++)
-        {
-            if (assemblies[i].GetName().Name == McmAssemblyName) return true;
-        }
-
-        return false;
-    }
-
-    // Every method that touches MCMSettings must be NoInlining and may only be called when MCM is loaded.
-    // Otherwise the game tries to load MCM's classes and crashes when MCM is not installed.
-    [MethodImpl(MethodImplOptions.NoInlining)]
-    private static bool McmHasSettings() => MCMSettings.Instance != null;
-
-    [MethodImpl(MethodImplOptions.NoInlining)]
-    private static bool McmOnlyMainHero() => MCMSettings.Instance?.OnlyMainHero ?? ModConfiguration.OnlyMainHeroDefault;
-
-    [MethodImpl(MethodImplOptions.NoInlining)]
-    private static bool McmAffectShields() => MCMSettings.Instance?.AffectShields ?? ModConfiguration.AffectShieldsDefault;
-
-    [MethodImpl(MethodImplOptions.NoInlining)]
-    private static bool McmFatalHitsAlwaysStick() => MCMSettings.Instance?.FatalHitsAlwaysStick ?? ModConfiguration.FatalHitsAlwaysStickDefault;
-
-    [MethodImpl(MethodImplOptions.NoInlining)]
-    private static int McmArrowLimit() => MCMSettings.Instance?.ArrowLimit ?? ModConfiguration.ArrowLimitDefault;
-
-    [MethodImpl(MethodImplOptions.NoInlining)]
-    private static int McmBoltLimit() => MCMSettings.Instance?.BoltLimit ?? ModConfiguration.BoltLimitDefault;
-
-    [MethodImpl(MethodImplOptions.NoInlining)]
-    private static int McmThrowingAxeLimit() => MCMSettings.Instance?.ThrowingAxeLimit ?? ModConfiguration.ThrowingAxeLimitDefault;
-
-    [MethodImpl(MethodImplOptions.NoInlining)]
-    private static int McmThrowingKnifeLimit() => MCMSettings.Instance?.ThrowingKnifeLimit ?? ModConfiguration.ThrowingKnifeLimitDefault;
-
-    [MethodImpl(MethodImplOptions.NoInlining)]
-    private static int McmJavelinLimit() => MCMSettings.Instance?.JavelinLimit ?? ModConfiguration.JavelinLimitDefault;
-
-    [MethodImpl(MethodImplOptions.NoInlining)]
-    private static int McmShieldArrowLimit() => MCMSettings.Instance?.ShieldArrowLimit ?? ModConfiguration.ShieldArrowLimitDefault;
-
-    [MethodImpl(MethodImplOptions.NoInlining)]
-    private static int McmShieldBoltLimit() => MCMSettings.Instance?.ShieldBoltLimit ?? ModConfiguration.ShieldBoltLimitDefault;
-
-    [MethodImpl(MethodImplOptions.NoInlining)]
-    private static int McmShieldThrowingAxeLimit() => MCMSettings.Instance?.ShieldThrowingAxeLimit ?? ModConfiguration.ShieldThrowingAxeLimitDefault;
-
-    [MethodImpl(MethodImplOptions.NoInlining)]
-    private static int McmShieldThrowingKnifeLimit() => MCMSettings.Instance?.ShieldThrowingKnifeLimit ?? ModConfiguration.ShieldThrowingKnifeLimitDefault;
-
-    [MethodImpl(MethodImplOptions.NoInlining)]
-    private static int McmShieldJavelinLimit() => MCMSettings.Instance?.ShieldJavelinLimit ?? ModConfiguration.ShieldJavelinLimitDefault;
-
-    [MethodImpl(MethodImplOptions.NoInlining)]
-    private static bool McmLoggingEnabled() => MCMSettings.Instance?.LoggingEnabled ?? ModConfiguration.LoggingEnabledDefault;
 
     private static ModConfiguration LoadFromFile()
     {
