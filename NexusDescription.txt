@@ -1,7 +1,7 @@
 [center][size=4]Projectiles [color=#93c47d]stop piling up[/color] in bodies and shields.[/size]
 [size=3]Set how many arrows, bolts, throwing axes, throwing knives and javelins may stick. The rest [color=#93c47d]bounce off[/color] and drop to the ground.[/size]
 
-[i][color=#93c47d]The idea and original code are by [/color][color=#ffff00]Menschweinhorn[/color][color=#93c47d] - I simply revived the mod.[/color][/i]
+[i][color=#93c47d]The idea and original code are by [/color][url=https://www.nexusmods.com/profile/Menschweinhorn]Menschweinhorn[/url][color=#93c47d] - I simply revived the mod.[/color][/i]
 [i][color=#93c47d]Original mod: [/color][url=https://www.nexusmods.com/mountandblade2bannerlord/mods/4355]No more stuck projectiles[/url][/i]
 
 [color=#93c47d][size=3]Supported game versions: 1.5.7. And legacy 1.4.8.[/size][/color][/center]
@@ -94,7 +94,7 @@ Português (BR), 简体中文, 繁體中文, Deutsch, Français, Italiano, 日�
    Turn on [color=#ffd966]Logging for debugging[/color] in [color=#ffd966]MCM[/color] settings or [color=#ffd966]ModConfiguration.xml[/color] in mod folder, [color=#f6b26b]repeat the problem[/color], then attach the file from [color=#ffd966]Modules[/color]\[color=#f1c232]NoMoreStuckProjectilesRedux[/color]\[color=#ffd966]logs[/color] to your [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/2018]ButterLib[/url] crash report.
 
 [color=#a4c2f4]General Credits:[/color]
-   Thanks to [color=#ffff00]Menschweinhorn[/color] for the idea and the original code.
+   Thanks to [url=https://www.nexusmods.com/profile/Menschweinhorn]Menschweinhorn[/url] for the idea and the original code.
    Thanks to [url=https://next.nexusmods.com/profile/LesserScholar]Lesser Scholar[/url], who made the extensive [url=https://www.youtube.com/watch?v=tOziMRXJ7tM&list=PLzebdAxJeltRwfJ8jzsNolgHkRvLjoCRC]Artisan Workshop Mod Tutorial[/url].
    Thanks to [url=https://next.nexusmods.com/profile/LitauenLitauen]LitauenLitauen[/url] for his priceless modding documentation at [url=http://bannerlordmodding.lt/]BannerlordModding.lt[/url].
    Thanks to the Mount & Blade Modding community and its [url=https://discord.gg/TGpNRpXGQq]Discord Channel[/url].
