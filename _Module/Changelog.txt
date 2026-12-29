@@ -1,7 +1,11 @@
-﻿NMSPR v1.5.7.0 :
+NMSPR v1.5.7.1 :
+
+- This mod now only supports the latest game version, 1.5.7. The last version for 1.4.8 is under "Old files" on Nexus.
+
+NMSPR v1.5.7.0 :
 
 - Updated for game version 1.5.7. Game versions 1.5.7, 1.4.8 and 1.4.7 are in the same download. Game version 1.4.5 is no longer supported.
 - Mod Configuration Menu is no longer required. Without it, change the settings in Modules\NoMoreStuckProjectilesRedux\ModConfiguration.xml.
 - Added "Logging for debugging" in the new "Technical settings" group (default: off).
-	It writes to Modules\NoMoreStuckProjectilesRedux\logs.
+   It writes to Modules\NoMoreStuckProjectilesRedux\logs.
 - Added translations for 12 languages.

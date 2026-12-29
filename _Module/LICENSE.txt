@@ -1,0 +1,13 @@
+No More Stuck Projectiles Redux
+
+The idea and the original code are by Menschweinhorn:
+No more stuck projectiles, https://www.nexusmods.com/mountandblade2bannerlord/mods/4355
+Updated and changed by TadasTheLithuanian.
+
+This mod keeps the permissions of the original mod, as they are on its page (as of 2026-12-29):
+- You can upload the file to other sites, but you must credit Menschweinhorn as the creator.
+- You may modify the files and release bug fixes or improvements without permission or credit.
+- You may convert the file to work with other games, if you credit Menschweinhorn as the creator.
+- You may use the assets without permission or credit, also in mods that earn Donation Points.
+- You may not use the assets in mods or files that are sold.
+- You must ask Menschweinhorn before you use the files for forks or parallel versions, modify them with generative AI, or use them to train AI models.

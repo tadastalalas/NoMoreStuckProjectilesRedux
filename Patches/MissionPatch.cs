@@ -15,7 +15,7 @@ namespace NoMoreStuckProjectilesRedux.Patches;
 [HarmonyPatch(typeof(Mission), nameof(Mission.HandleMissileCollisionReaction))]
 internal class MissionPatch
 {
-    // String-named vanilla members, present in 1.5.7, 1.4.8 and 1.4.7: Mission._missilesDictionary, Mission.Missile, Missile.Weapon, Missile.Entity.
+    // String-named vanilla members, present in 1.5.7: Mission._missilesDictionary, Mission.Missile, Missile.Weapon, Missile.Entity.
     private const string MissilesDictionaryFieldName = "_missilesDictionary";
     private const string MissileTypeName = "Missile";
     private const string MissileWeaponPropertyName = "Weapon";
